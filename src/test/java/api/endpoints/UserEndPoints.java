@@ -27,10 +27,8 @@ public class UserEndPoints {
 		
 		public static Response readUser(String userName)
 		{
-			Response response=given()
-							.pathParam("username",userName)
-			.when()
-				.get(Routes.get_url);
+			Response response=given().pathParam("username",userName)
+			.when().get(Routes.get_url);
 				
 			return response;
 		}
